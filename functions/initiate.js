@@ -1,5 +1,5 @@
 //File initiates web3 interface and defines our contract in the ethereum network
-var Web3 = require('web');
+var Web3 = require('web3');
 var web3 = new Web3();
 //Setting our provider for the ethereum network
 web3 = new Web3(new Web3.providers.HttpProvider("http://localhost:8545"));

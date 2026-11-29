@@ -16,6 +16,6 @@ var contract = ContractFromABI.at('0xd022b2e644c614bbb8391eae0db5d0182c779882');
 // * @returns {integer}
 // */
 module.exports = (exchangeId = 0, context, callback) => {
-  contract.CompleteExchange(exchangeId);
+  contract.completeExchange(exchangeId);
   callback(null, exchangeId);
 };
